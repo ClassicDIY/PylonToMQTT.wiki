@@ -17,31 +17,31 @@ Press the Flash! button to start the flashing process.
 
 Press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
 <p align="center">
-    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/master/Pictures/BeginFlash.PNG>    
+    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/BeginFlash.PNG>    
 </p>
 <p align="center">
-    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/master/Pictures/Flasher2.PNG>    
+    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher2.PNG>    
 </p>
 <p align="center">
-    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/master/Pictures/Flasher3.PNG>    
+    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher3.PNG>    
 </p>
 
 Reset your ESP32 device once Flashing is successful.
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/master/Pictures/Flasher4.PNG>    
+    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher4.PNG>    
 </p>
 
 Press Setup WIFI and enter your wifi SSID and password
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/master/Pictures/Flasher5.PNG>    
+    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher5.PNG>    
 </p>
 
 The flasher tool will launch your default browser with the PylonToMQTT home page.
 
 <p align="center">
-    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/master/Pictures/Flasher6.PNG>    
+    <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher6.PNG>    
 </p>
 
 <p>
