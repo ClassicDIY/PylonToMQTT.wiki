@@ -6,7 +6,7 @@
 
 Connect your ESP32 device to a USB port on your PC.
 
-Download firmware.zip from https://github.com/ClassicDIY/PylonToMQTT/releases and extract the content.
+Download firmware.zip from https://github.com/ClassicDIY/PylonToMQTT/releases and extract the content into your download folder.
 
 go to the extracted folder in your download folder and run flasher.exe.
 
