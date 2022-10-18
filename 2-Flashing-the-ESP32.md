@@ -15,7 +15,7 @@ Press the Flash! button to start the flashing process.
     <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher1.PNG>    
 </p>
 
-Press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
+You may have to press the 'Boot' button on your ESP32 device to initiate the flashing process (this may not be required on some dev boards).
 
 <p align="center">
     <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher3.PNG>    
