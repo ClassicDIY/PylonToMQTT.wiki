@@ -21,8 +21,6 @@ You may have to press the 'Boot' button on your ESP32 device to initiate the fla
     <img src=https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/Flasher3.PNG>    
 </p>
 
-Reset your ESP32 device once Flashing is successful.
-
 Press Setup WIFI and enter your wifi SSID and password
 
 <p align="center">
