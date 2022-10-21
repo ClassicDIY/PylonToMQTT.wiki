@@ -1,7 +1,7 @@
 An alternative to the ESP32, the python implementation of the MQTT publisher allows you to run everything on a Raspberry Pi including home assistant, InfluxDB and Grafana.
 
 
-## **Get It**
+**Get It**
 
 1. Copy this repository (if you understand git, you can get it that way too)  
     `wget https://github.com/ClassicDIY/PylonToMQTT/archive/refs/heads/main.zip`
