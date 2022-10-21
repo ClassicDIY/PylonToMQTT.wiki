@@ -4,5 +4,5 @@ Welcome to the PylonToMQTT wiki!
 ## [Jakiper RS232 cable & adapter](https://github.com/ClassicDIY/PylonToMQTT/wiki/3-Jakiper-RS232-cable-&-adapter)
 
 <p>
-<a href="url"><img src="https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/WIP.jpg" align="left" height="400" width="400" ></a>
+<a href="url"><img src="https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/WIP.jpg" align="left" height="200" width="200" ></a>
 </p>
