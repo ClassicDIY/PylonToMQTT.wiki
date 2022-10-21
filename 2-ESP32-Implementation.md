@@ -1,3 +1,5 @@
+## ** Flashing the ESP32 **
+
 # Flashing the ESP32 with the PylonToMQTT firmware from a Windows 10 PC
 
 <p align="center">
