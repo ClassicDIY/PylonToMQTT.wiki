@@ -39,7 +39,7 @@ Make sure that you have access to an MQTT broker; either install one on your ser
 1. Install Python 3.9 or newer and pip. Consult the documentation for your particular computer.
 2. Install these libraries: **paho-mqtt**, **pyserial**, **numpy**, **construct** using pip:  
     ```
-    pip install pymodbus paho-mqtt
+    pip install pymodbus paho-mqtt numpy construct
     ```   
 3. Install or setup access to an MQTT server like [Dioty](http://www.dioty.co/).  Make sure that you have a username and password defined
 4. Run the program from the command line where the pylon_to_mqtt.py is located with the proper parameters:  
