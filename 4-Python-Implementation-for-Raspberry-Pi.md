@@ -55,7 +55,7 @@ Using the "Dockerfile" in this directory will allow an image to be built that ca
 2. Install or setup access to an MQTT server like [Dioty](http://www.dioty.co/) or mosquitto on your local network
 3. Issue the following command to build the docker image in the docker virtual environment (only need to do this once):  
     ```
-    docker build -t pylon_to_mqtt:latest .
+    docker build -t pylon_to_mqtt .
     ```
     note: the period at the end is required
     
