@@ -151,17 +151,15 @@ Make sure that you have access to an MQTT broker; either install one on your ser
     ```   
 3. Run the program from the command line where the pylon_to_mqtt.py is located with the proper parameters:  
     ```
-    cd ~/PylonToMQTT-main/Code/Python/
+    cd ~/PylonToMQTT-main/Code/Python
     python3 pylon_to_mqtt.py --pylon_port /dev/ttyUSB0 --rack_name Main --mqtt_host <127.0.0.1> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password> --publish_rate <5>
     ```
 
 ### **2. Using docker**
 
-Using the "Dockerfile" in this directory will allow an image to be built that can run the program. The Dockerfile uses a base image that already includes python and instructions to install the 3 needed libraries so you can skip installing python and pip, but you must install docker.  
+Using the "Dockerfile" in the ~/PylonToMQTT-main/Code/Python directory will allow an image to be built that can run the program. The Dockerfile uses a base image that already includes python and instructions to install the 4 needed libraries.  
 
-1. Install docker on your host - look this up on the web and follow the instructions for your computer.
-2. Install or setup access to an MQTT server like [Dioty](http://www.dioty.co/) or mosquitto on your local network
-3. Issue the following command to build the docker image in the docker virtual environment (only need to do this once):  
+1. Issue the following command to build the docker image in the docker virtual environment (only need to do this once):  
     ```
     docker build -t pylon_to_mqtt .
     ```
@@ -178,9 +176,9 @@ Using the "Dockerfile" in this directory will allow an image to be built that ca
 
 #### Setup telegraf:
 
-* **cp ~/PylonToMQTT-main/Code/Python/telegraf.conf ~/IOTstack/volumes/telegraf/**
+* `cp ~/PylonToMQTT-main/Code/Python/telegraf.conf ~/IOTstack/volumes/telegraf/`
 
-* **docker container restart telegraf**
+* `docker container restart telegraf`
 
 #### Setup Portainer-ce: 
 _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)_
