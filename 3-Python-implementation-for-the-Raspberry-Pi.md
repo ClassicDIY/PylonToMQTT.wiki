@@ -134,11 +134,12 @@ Before setting up IOTStack and docker, create a new group called docker and add 
 
 1. Copy this repository (if you understand git, you can get it that way too)  
    ```
-    wget https://github.com/ClassicDIY/PylonToMQTT/archive/refs/heads/main.zip
+   cd ~
+   wget https://github.com/ClassicDIY/PylonToMQTT/archive/refs/heads/main.zip
    ```
 2. Extract the zip file: 
    ``` 
-    unzip main.zip
+   unzip main.zip
    ```
 3. Change directory  
    ```
