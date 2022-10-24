@@ -50,15 +50,8 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 ## Setup IOTstack:
 
-The benefit of using IOTStack is that it makes it easy to include other docker images like InfluxDB, Telegraf, Portainer-ce and Grafana.
+The benefit of using IOTStack is that it makes it easy to include other docker images like InfluxDB, Telegraf, Portainer-ce and Grafana.  
 
-![Grafana sample](https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/grafana%201.jpg)
-
-### Sample grafana dashboard 
-
-![Portainer sample](https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/Portainer.PNG)
-
-### Portainer - Container list running on Raspberry PI
 
 Before setting up IOTStack and docker, create a new group called docker and add the current user to the docker group.
 1. Create the docker group if it does not exist. `sudo groupadd docker`
@@ -106,12 +99,12 @@ Required patches;
 * select **Docker Commands** and then **Start stack**.
 
 * You should see the following logs
- ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_BuildStack.PNG)
+ ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_BuildStack.PNG)
 
 * exit menu.sh and run **docker ps**
 
 * You should see the following docker containers
- ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_docker_ps.PNG)
+ ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_docker_ps.PNG)
 
 # 3.2 Installing PylonToMQTT on a Raspberry Pi  
 
