@@ -54,34 +54,56 @@ The benefit of using IOTStack is that it makes it easy to include other docker i
 
 
 Before setting up IOTStack and docker, create a new group called docker and add the current user to the docker group.
-1. Create the docker group if it does not exist. `sudo groupadd docker`
-1. Add the current user to the docker group. `sudo usermod -aG docker $USER`
-1. Log in to the new docker group (to avoid having to log out / log in again; but if not enough, try to reboot): `newgrp docker`
+1. Create the docker group if it does not exist. 
+``` 
+   sudo groupadd docker 
+```
+1. Add the current user to the docker group. 
+```
+   sudo usermod -aG docker $USER
+```
+1. Log in to the new docker group (to avoid having to log out / log in again; but if not enough, try to reboot): 
+```
+   newgrp docker
+```
 
 ### IOTStack installation:
 
 _( IOTStack Wiki available at:` [https://sensorsiot.github.io/IOTstack/Basic_setup/](https://sensorsiot.github.io/IOTstack/) )_
 
-* `cd ~`
+```
+cd ~
+sudo apt install -y curl
+```
 
-* `sudo apt install -y curl`
-
-* `curl -fsSL https://raw.githubusercontent.com/SensorsIot/IOTstack/master/install.sh | bash` 
+```
+curl -fsSL https://raw.githubusercontent.com/SensorsIot/IOTstack/master/install.sh | bash
+```
 _say yes to everything_
 
 Required patches;
 
-* `sudo bash -c '[ $(egrep -c "^allowinterfaces eth\*,wlan\*" /etc/dhcpcd.conf) -eq 0 ] && echo "allowinterfaces eth*,wlan*" >> /etc/dhcpcd.conf'`  
+```
+   sudo bash -c '[ $(egrep -c "^allowinterfaces eth\*,wlan\*" /etc/dhcpcd.conf) -eq 0 ] && echo "allowinterfaces eth*,wlan*" >> /etc/dhcpcd.conf'  
+```
 
-* `echo $(cat /boot/cmdline.txt) cgroup_memory=1 cgroup_enable=memory | sudo tee /boot/cmdline.txt`
+```
+   echo $(cat /boot/cmdline.txt) cgroup_memory=1 cgroup_enable=memory | sudo tee /boot/cmdline.txt
+```
 
-* `sudo reboot now`
+```
+   sudo reboot now
+```
 
 * login again with **ssh pi@192.168.0.25**
 
-* `cd ~/IOTstack`
+```
+   cd ~/IOTstack
+```
 
-* `./menu.sh`
+```
+   ./menu.sh
+```
 
 #### Select the other required containers
 
@@ -111,11 +133,17 @@ Required patches;
 ## **Get It**
 
 1. Copy this repository (if you understand git, you can get it that way too)  
-    `wget https://github.com/ClassicDIY/PylonToMQTT/archive/refs/heads/main.zip`
-2. Extract the zip file:  
-    `unzip main.zip`
+```
+    wget https://github.com/ClassicDIY/PylonToMQTT/archive/refs/heads/main.zip
+```
+2. Extract the zip file: 
+``` 
+    unzip main.zip
+```
 3. Change directory  
-     `cd PylonToMQTT-main/Code/Python/`  
+```
+   cd PylonToMQTT-main/Code/Python/
+```
 
 ## **Run It**
 
@@ -174,15 +202,28 @@ Using the "Dockerfile" in the ~/PylonToMQTT-main/Code/Python directory will allo
     ```
     docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host 192.168.86.23
     ```  
+If you get an error and need to re-run the docker run command, you may need to remove the old one. Use the following command.
+
+```
+docker container prune
+```
 
 #### Setup telegraf:
 
-* `cp ~/PylonToMQTT-main/Code/Python/telegraf.conf ~/IOTstack/volumes/telegraf/`
+```
+   sudo cp ~/PylonToMQTT-main/Code/Python/telegraf.conf ~/IOTstack/volumes/telegraf/
+```
 
-* `docker container restart telegraf`
+```
+   docker container restart telegraf
+```
 
 #### Setup Portainer-ce: 
 _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)_
+
+```
+   docker container restart portainer-ce
+```
 
 * Browse **192.168.0.25:9000**
 
