@@ -69,7 +69,7 @@ Before setting up IOTStack and docker, create a new group called docker and add 
 
 ### IOTStack installation:
 
-_( IOTStack Wiki available at:` [https://sensorsiot.github.io/IOTstack/Basic_setup/](https://sensorsiot.github.io/IOTstack/) )_
+* _( IOTStack Wiki available at:` [https://sensorsiot.github.io/IOTstack/Basic_setup/](https://sensorsiot.github.io/IOTstack/) )_
 
    ```
    cd ~
@@ -79,9 +79,9 @@ _( IOTStack Wiki available at:` [https://sensorsiot.github.io/IOTstack/Basic_set
    ```
    curl -fsSL https://raw.githubusercontent.com/SensorsIot/IOTstack/master/install.sh | bash
    ```
-_say yes to everything_
+   _say yes to everything_
 
-Required patches;
+* Required patches;
 
    ```
    sudo bash -c '[ $(egrep -c "^allowinterfaces eth\*,wlan\*" /etc/dhcpcd.conf) -eq 0 ] && echo "allowinterfaces eth*,wlan*" >> /etc/dhcpcd.conf'  
