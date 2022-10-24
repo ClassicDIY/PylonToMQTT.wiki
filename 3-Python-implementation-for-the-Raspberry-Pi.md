@@ -232,10 +232,10 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 * Connect
 
 * Select **Containers** from the Portainer Dashboard and click the logs Quick Actions Icon
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_Containers.PNG)
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/pictures/IOTStack_Containers.PNG)
 
 * If everything works the PylonToMQTT logs should look like the following;
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTLogs.PNG)
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/pictures/IOTStack_MQTTLogs.PNG)
 
 #### Setup grafana:
 * Browse **192.168.0.25:3000**
