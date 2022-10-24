@@ -1,8 +1,7 @@
 An alternative to the ESP32, the python implementation of the MQTT publisher allows you to run everything on a Raspberry Pi including home assistant, InfluxDB and Grafana.
 
-
-
-# The following instructions describe how to setup a Raspberry Pi with the required components to make use of the PylonToMQTT app.
+# 3.1 Preparing the Raspberry Pi
+##  The following instructions describe how to setup a Raspberry Pi with the required components to make use of the PylonToMQTT app.
 
 1. Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager.
 1. Install Docker and IOTstack.
