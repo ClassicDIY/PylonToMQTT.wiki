@@ -112,7 +112,8 @@ Required patches;
 * You should see the following docker containers
  ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_docker_ps.PNG)
 
-# 3.2 Installing the Python Implementation on the Raspberry Pi
+# 3.2 Installing PylonToMQTT on a Raspberry Pi  
+
 ## **Get It**
 
 1. Copy this repository (if you understand git, you can get it that way too)  
