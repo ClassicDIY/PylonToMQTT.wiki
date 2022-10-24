@@ -248,7 +248,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 * HTTP Method: **GET**
 * Save & Test
 
-* Import sample dashboard from https://github.com/ClassicDIY/PylonToMQTT/blob/master/code/Python/grafana_dashboard.json
+* Import sample dashboard from https://github.com/ClassicDIY/PylonToMQTT/blob/main/grafana_dashboard.json
 
 ##  Troubleshooting: Connect to MQTT broker using MQTTfx to see the data PylonToMQTT is publishing.
 
