@@ -149,9 +149,9 @@ Make sure that you have access to an MQTT broker; either install one on your ser
     ```
     pip install pymodbus paho-mqtt numpy construct
     ```   
-3. Install or setup access to an MQTT server like [Dioty](http://www.dioty.co/).  Make sure that you have a username and password defined
-4. Run the program from the command line where the pylon_to_mqtt.py is located with the proper parameters:  
+3. Run the program from the command line where the pylon_to_mqtt.py is located with the proper parameters:  
     ```
+    cd ~/PylonToMQTT-main/Code/Python/
     python3 pylon_to_mqtt.py --pylon_port /dev/ttyUSB0 --rack_name Main --mqtt_host <127.0.0.1> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password> --publish_rate <5>
     ```
 
