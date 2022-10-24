@@ -121,7 +121,15 @@ Required patches;
 2. Extract the zip file:  
     `unzip main.zip`
 3. Change directory  
-     `cd PylonToMQTT-main/Code/Python/`
+     `cd PylonToMQTT-main/Code/Python/`  
+
+## **Run It**
+
+There are several ways to run this program:
+
+1. **Standalone** - must have an MQTT server available and python 3 installed
+2. **docker** - must have an MQTT server available and docker installed  
+
 
 When it comes time to run the program, there are parameters that can be set or passed they are:  
 **Parameters:**  
@@ -135,14 +143,8 @@ When it comes time to run the program, there are parameters that can be set or p
 --mqtt_pass <password>          : The password to access the MQTT Broker (default is no password).
 --publish_rate <5>              : The amount of seconds between updates when in wake mode (default is 5 seconds).
 
-```  
-
-## **Run It**
-
-There are several ways to run this program:
-
-1. **Standalone** - must have an MQTT server available and python 3 installed
-2. **docker** - must have an MQTT server available and docker installed
+```   
+ 
 
 ### **1. Standalone**
 
