@@ -175,7 +175,7 @@ Make sure that you have access to an MQTT broker; either install one on your ser
 1. To verify that you have Python 3 installed run `python --version`. 
 2. Install these libraries: **paho-mqtt**, **pyserial**, **numpy**, **construct** using pip:  
     ```
-    pip install pymodbus paho-mqtt numpy construct
+    pip install pyserial paho-mqtt numpy construct
     ```   
 3. Run the program from the command line where the pylon_to_mqtt.py is located with the proper parameters:  
     ```
