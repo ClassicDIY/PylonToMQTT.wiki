@@ -73,7 +73,7 @@ _( IOTStack Wiki available at:` [https://sensorsiot.github.io/IOTstack/Basic_set
 
 * `sudo apt install -y curl`
 
-* `curl -fsSL https://raw.githubusercontent.com/SensorsIot/IOTstack/master/install.sh | bash`
+* `curl -fsSL https://raw.githubusercontent.com/SensorsIot/IOTstack/master/install.sh | bash` _say yes to everything_
 
 Required patches;
 
