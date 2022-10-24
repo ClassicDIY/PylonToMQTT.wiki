@@ -149,7 +149,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 * You should see the following messages from PylonToMQTT
 ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTfxSubscribe.PNG)
 
-
+# 3.2 Installing the Python Implementation on the Raspberry Pi
 ## **Get It**
 
 1. Copy this repository (if you understand git, you can get it that way too)  
