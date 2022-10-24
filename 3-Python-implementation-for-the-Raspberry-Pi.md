@@ -144,7 +144,7 @@ When it comes time to run the program, there are parameters that can be set or p
 
 Make sure that you have access to an MQTT broker; either install one on your server or use one of the internet based ones like [Dioty](http://www.dioty.co/). Once you have that setup, make sure that you have a username and password defined, you will need it to both publish data and to get the data once it is published.  
 
-1. Install Python 3.9 or newer and pip. Consult the documentation for your particular computer.
+1. To verify that you have Python 3 installed run `python --version`. 
 2. Install these libraries: **paho-mqtt**, **pyserial**, **numpy**, **construct** using pip:  
     ```
     pip install pymodbus paho-mqtt numpy construct
