@@ -101,7 +101,7 @@ Required patches;
 * You should see the following logs
  ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_BuildStack.PNG)
 
-* exit menu.sh and run **docker ps**
+* exit menu.sh and run `docker ps`
 
 * You should see the following docker containers
  ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_docker_ps.PNG)
