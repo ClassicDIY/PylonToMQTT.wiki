@@ -1,7 +1,16 @@
-An alternative to the ESP32, the python implementation of the MQTT publisher allows you to run everything on a Raspberry Pi including home assistant, InfluxDB and Grafana.
+An alternative to the ESP32, the python implementation of the MQTT publisher allows you to run everything on a Raspberry Pi including mosquitto, telegraf, InfluxDB and Grafana.
 
-# 3.1 Preparing the Raspberry Pi
-##  The following instructions describe how to setup a Raspberry Pi with the required components to make use of the PylonToMQTT app.
+* PylonToMQTT: Reads serial data from the battery console port and publishes the results to an MQTT Broker.
+* Mosquitto: MQTT broker
+* Telegraf: MQTT subscriber that sends data to InfluXDB
+* InfluxDB: Time series database used by Grafana
+* Grafana: Graphical interface.
+
+If you simply want to add PylonToMQTT to an existing setup that already has the above containers, skip to section 3.2. 
+
+# 3.1 Preparing the Raspberry Pi  
+
+The following instructions describe how to setup a Raspberry Pi with the required components to make use of the PylonToMQTT app.  
 
 1. Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager.
 1. Install Docker and IOTstack.
@@ -19,7 +28,7 @@ An alternative to the ESP32, the python implementation of the MQTT publisher all
 
 * install sd card into rpi and power it up.
 
-* Find raspberry pi's IP address on your router and reserve address. (example used in this document is 192.168.0.25, yours will be different)
+* Find raspberry pi's IP address on your router and reserve address. (**example used in this document is 192.168.0.25, yours will be different**)
 
 * log in using **ssh pi@192.168.0.25** (default password is **raspberry**)
 
@@ -91,7 +100,7 @@ Required patches;
 **portainer-ce**
 **telegraf**
 
-* Select enter when done.
+* Press enter when done.
 
 * select **Docker Commands** and then **Start stack**.
 
@@ -102,52 +111,6 @@ Required patches;
 
 * You should see the following docker containers
  ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_docker_ps.PNG)
-
-#### Setup telegraf:
-
-* **cp ~/IOTstack/volumes/telegraf/**
-
-* **docker container restart telegraf**
-
-#### Setup Portainer-ce: 
-_(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)_
-
-* Browse **192.168.0.25:9000**
-
-* Create an **admin** User & Password
-* Select: **Docker (Manage the local Docker environment)**
-* Connect
-
-* Select **Containers** from the Portainer Dashboard and click the logs Quick Actions Icon
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_Containers.PNG)
-
-* If everything works the PylonToMQTT logs should look like the following;
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTLogs.PNG)
-
-#### Setup grafana:
-* Browse **192.168.0.25:3000**
-* Use admin/admin as the default username/password, set a new password
-* Create a new InfluxDB datasource ([Video tutorial](https://youtu.be/BaCugQvhQ00))
-* URL: **http://influxdb:8086**
-* Database: **mqtt_solar**
-* User: **dba**
-* Password: **supremo**
-* HTTP Method: **GET**
-* Save & Test
-
-* Import sample dashboard from https://github.com/ClassicDIY/PylonToMQTT/blob/master/code/Python/grafana_dashboard.json
-
-##  Troubleshooting: Connect to MQTT broker using MQTTfx to see the data PylonToMQTT is publishing.
-
-* Download and install _[MQTT.fx](https://mqttfx.jensd.de/)_
-
-* Connect to the MQTT broker using the Pi's IP and port 1883
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTfxSetup.PNG)
-
-* Subscribe to **PylonToMQTT/#**
-
-* You should see the following messages from PylonToMQTT
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTfxSubscribe.PNG)
 
 # 3.2 Installing the Python Implementation on the Raspberry Pi
 ## **Get It**
@@ -179,7 +142,6 @@ There are several ways to run this program:
 
 1. **Standalone** - must have an MQTT server available and python 3 installed
 2. **docker** - must have an MQTT server available and docker installed
-3. **docker-compose** - must have docker and docker-compose installed, provides it's own MQTT broker 
 
 ### **1. Standalone**
 
@@ -217,33 +179,51 @@ Using the "Dockerfile" in this directory will allow an image to be built that ca
     docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host 192.168.86.23
     ```  
 
+#### Setup telegraf:
 
-### **3. Using docker-compose**
+* **cp ~/PylonToMQTT-main/Code/Python/telegraf.conf ~/IOTstack/volumes/telegraf/**
 
-Use this method if you want to automatically install an MQTT broker (mosquitto) locally and run the program at the same time. This method takes advantage of docker-compose which will build a system that includes both an MQTT service and a service running the classic_mqtt.py script automatically. The definition for these services are in pylon_mqtt_compose.yml. If you are pushing your data to the internet, this may not be the preferred method for you.
-Note: if you need to change anything in the yml file or the ".env" file, you need to tell docker-compose to rebuild the images with the command listed in step 4 below.  
+* **docker container restart telegraf**
 
-1. Install docker and docker-compose on your host - look this up on the web and follow the instructions for your computer.
-2. In the pylon_mqtt_compose.yml file, you can set environment variables needed to run the program. Edit the yml to set them to the needed values. They correspond to the parameters for the pylon_to_mqtt.py program. To edit this file on the Raspberry Pi, I like nano.
-    ```
-      - LOGLEVEL=DEBUG
-      - PYLON_PORT=<The URL or IP address of your classic>
-      - RACK_NAME=<The port of your classic, usually 502>
-      - MQTT_HOST=mosquitto
-      - MQTT_PORT=1883
-      - MQTT_ROOT=PylonToMQTT
-      - MQTT_USER=
-      - MQTT_PASS=
-    ```
-3. Tell docker-compose to download, build and start up the both mosquitto and the script with the following command.
-    ```
-    docker-compose -f pylon_mqtt_compose.yml up
-    ```
-4. Only use this if you change anything in pylon_mqtt_compose.yml or Dockerfile after you have already run the command in step 3 above. This tells docker-compose to rebuild and save the images (then use the command in step 3 to run it again):
-    ```
-    docker-compose -f pylon_mqtt_compose.yml build
-    ```
+#### Setup Portainer-ce: 
+_(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)_
 
+* Browse **192.168.0.25:9000**
+
+* Create an **admin** User & Password
+* Select: **Docker (Manage the local Docker environment)**
+* Connect
+
+* Select **Containers** from the Portainer Dashboard and click the logs Quick Actions Icon
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_Containers.PNG)
+
+* If everything works the PylonToMQTT logs should look like the following;
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTLogs.PNG)
+
+#### Setup grafana:
+* Browse **192.168.0.25:3000**
+* Use admin/admin as the default username/password, set a new password
+* Create a new InfluxDB datasource ([Video tutorial](https://youtu.be/BaCugQvhQ00))
+* URL: **http://influxdb:8086**
+* Database: **mqtt_pylon**
+* User: **dba**
+* Password: **supremo**
+* HTTP Method: **GET**
+* Save & Test
+
+* Import sample dashboard from https://github.com/ClassicDIY/PylonToMQTT/blob/master/code/Python/grafana_dashboard.json
+
+##  Troubleshooting: Connect to MQTT broker using MQTTfx to see the data PylonToMQTT is publishing.
+
+* Download and install _[MQTT.fx](https://mqttfx.jensd.de/)_
+
+* Connect to the MQTT broker using the Pi's IP and port 1883
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTfxSetup.PNG)
+
+* Subscribe to **PylonToMQTT/#**
+
+* You should see the following messages from PylonToMQTT
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTfxSubscribe.PNG)
 
 
 
