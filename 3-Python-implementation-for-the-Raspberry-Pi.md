@@ -161,6 +161,7 @@ Using the "Dockerfile" in the ~/PylonToMQTT-main/Code/Python directory will allo
 
 1. Issue the following command to build the docker image in the docker virtual environment (only need to do this once):  
     ```
+    cd ~/PylonToMQTT-main/Code/Python
     docker build -t pylon_to_mqtt .
     ```
     note: the period at the end is required
