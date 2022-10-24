@@ -232,10 +232,10 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 * Connect
 
 * Select **Containers** from the Portainer Dashboard and click the logs Quick Actions Icon
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/pictures/IOTStack_Containers.PNG)
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_Containers.PNG)
 
 * If everything works the PylonToMQTT logs should look like the following;
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/pictures/IOTStack_MQTTLogs.PNG)
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_MQTTLogs.PNG)
 
 #### Setup grafana:
 * Browse **192.168.0.25:3000**
@@ -255,12 +255,12 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 * Download and install _[MQTT.fx](https://mqttfx.jensd.de/)_
 
 * Connect to the MQTT broker using the Pi's IP and port 1883
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTfxSetup.PNG)
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_MQTTfxSetup.PNG)
 
 * Subscribe to **PylonToMQTT/#**
 
 * You should see the following messages from PylonToMQTT
-![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/master/pictures/IOTStack_MQTTfxSubscribe.PNG)
+![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_MQTTfxSubscribe.PNG)
 
 
 
