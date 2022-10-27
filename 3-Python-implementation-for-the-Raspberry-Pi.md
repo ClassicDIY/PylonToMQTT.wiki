@@ -201,11 +201,11 @@ Using the "Dockerfile" in the ~/PylonToMQTT-main/Code/Python directory will allo
     ```
 5. For example, if your Raspberry Pi is running the mosquitto MQTT broker (with no user/pw) and it's IP address is 192.168.86.23, the docker run command would look similar to this:  
     ```
-    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host 192.168.86.23
+    docker run -d --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host 192.168.86.23
     ``` 
 6.  If you setup mosquitto using IOTStack then you can specify the network and set the mqtt_host to the broker container name (mosquitto), the docker run command would look similar to this:  
     ```
-    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0 --network iotstack_default pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host mosquitto
+    docker run -d --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0 --network iotstack_default pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host mosquitto
     ``` 
  
 If you get an error and need to re-run the docker run command, you may need to remove the old one. Use the following command.
