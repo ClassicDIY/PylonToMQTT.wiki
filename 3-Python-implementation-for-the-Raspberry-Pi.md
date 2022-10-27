@@ -181,7 +181,7 @@ Make sure that you have access to an MQTT broker; either install one on your ser
 3. Run the program from the command line where the pylon_to_mqtt.py is located with the proper parameters:  
     ```
     cd ~/PylonToMQTT-main/Code/Python
-    python3 pylon_to_mqtt.py --pylon_port /dev/ttyUSB0 --rack_name Main --mqtt_host <127.0.0.1> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password> --publish_rate <5>
+    python3 pylon_to_mqtt.py --pylon_port /dev/ttyUSB0 --baud_rate 9600 --rack_name Main --mqtt_host <127.0.0.1> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password> --publish_rate <5>
     ```
 
 ### **2. Using docker**
@@ -197,12 +197,17 @@ Using the "Dockerfile" in the ~/PylonToMQTT-main/Code/Python directory will allo
     
 4. Run the docker image and pass the parameters (substituting the correct values for parameter values):  
     ```
-    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host <127.0.0.1> --mqtt_port <1883> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password>
+    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --baud_rate 9600 --mqtt_host <127.0.0.1> --mqtt_port <1883> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password>
     ```
 5. For example, if your Raspberry Pi is running the mosquitto MQTT broker (with no user/pw) and it's IP address is 192.168.86.23, the docker run command would look similar to this:  
     ```
     docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host 192.168.86.23
-    ```  
+    ``` 
+6.  If you setup mosquitto using IOTStack then you can specify the network and set the mqtt_host to the broker container name (mosquitto), the docker run command would look similar to this:  
+    ```
+    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0 --network iotstack_default pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host mosquitto
+    ``` 
+ 
 If you get an error and need to re-run the docker run command, you may need to remove the old one. Use the following command.
 
    ```
