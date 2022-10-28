@@ -199,15 +199,17 @@ Using the "Dockerfile" in the ~/PylonToMQTT-main/Code/Python directory will allo
     ```
     note: the period at the end is required
     
->  There are a number of parameters that may be set for the docker run command:  
+There are a number of parameters that may be set for the docker run command:  
 
-_    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --baud_rate 9600 --mqtt_host <127.0.0.1> --mqtt_port <1883> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password>_
+_docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --baud_rate 9600 --rack_name Main --mqtt_host 127.0.0.1 --mqtt_port 1883 --mqtt_root PylonToMQTT --mqtt_user mqttuser --mqtt_pass mqttpassword --publish_rate 5_
 
-> 1. For example, if your Raspberry Pi is running the mosquitto MQTT broker (with no user/pw) and the broker's IP address is 192.168.86.23, the docker run command would look similar to this:  
+### Docker run examples:
+
+1. If your Raspberry Pi is running the mosquitto MQTT broker (with no user/pw) and the broker's IP address is 192.168.86.23, the docker run command would look similar to this:  
     ```
     docker run -d --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host 192.168.86.23
     ``` 
-> 1.  If you setup mosquitto using IOTStack from _3.1 Preparing the Raspberry Pi_ then you can specify the network and set the mqtt_host to the broker container name (mosquitto), the docker run command would look similar to this:  
+1.  If you setup mosquitto using IOTStack from _3.1 Preparing the Raspberry Pi_ then you can specify the network and set the mqtt_host to the broker container name (mosquitto), the docker run command would look similar to this:  
     ```
     docker run -d --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0 --network iotstack_default pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host mosquitto
     ``` 
