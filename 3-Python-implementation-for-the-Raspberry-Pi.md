@@ -287,7 +287,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 
 * Download and install _[MQTT.fx](https://mqttfx.jensd.de/)_
 
-* Connect to the MQTT broker using the Pi's IP and port 1883
+* Connect to the MQTT broker using _battery.local_ (or the Pi's IP) and the port 1883
 ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_MQTTfxSetup.PNG)
 
 * Subscribe to **PylonToMQTT/#**
