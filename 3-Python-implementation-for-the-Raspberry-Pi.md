@@ -18,23 +18,23 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 ## Raspberry Pi setup
 
-* Download the Raspberry Pi Imager found at [www.raspberrypi.org/software]
+1. Download the Raspberry Pi Imager found at [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 
-* Erase the SD card using the Raspberry Pi Imager.
+1. Erase the SD card using the Raspberry Pi Imager.
 
-* Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager. 
+1. Select the Raspberry Pi OS (32-bit) or the Raspberry Pi OS Lite (32-bit, no desktop).
 
-* For headless setup, SSH can be enabled by placing a file named **ssh** onto the boot partition of the SD card (see [www.raspberrypi.org/documentation/remote-access/ssh](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md))
+1. Press the gear icon and set the hostname to `battery`, enable SSH with password authentication, or public key, set the password for pi username.
 
-* install sd card into rpi and power it up.
+1. Flash the image onto a A2 32g SD card. 
 
-* Find raspberry pi's IP address on your router and reserve address. (**example used in this document is 192.168.0.25, yours will be different**)
+1. install sd card into rpi and power it up.
 
-* log in using **ssh pi@192.168.0.25** (default password is **raspberry**)
+1. log in using **ssh pi@battery.local** (password from step 4)
 
-* run `sudo raspi-config`
+1. run `sudo raspi-config`
 
-* select **update** then **Finish **when done
+1. select **update** then **Finish **when done
 
 * Change the default password using: **passwd** or use passwordless SSH access by copying your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)).
  Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.0.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
