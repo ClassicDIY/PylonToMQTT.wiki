@@ -24,7 +24,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 1. Select the Raspberry Pi OS (32-bit) or the Raspberry Pi OS Lite (32-bit, no desktop).
 
-1. Press the gear icon and set the hostname to `battery`, enable SSH with password authentication, or public key, set the password for the `pi` username.
+1. Press the gear icon and set the hostname to `battery`, enable SSH with password authentication, or public key (see note below), set the password for the `pi` username.
 
 1. Flash the image onto a A2 32g SD card. 
 
@@ -36,8 +36,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 1. select **update** then **Finish **when done
 
-* Change the default password using: **passwd** or use passwordless SSH access by copying your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)).
- Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.0.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
+* note: to use passwordless SSH access copy your public key to the _Set authorized_keys for 'pi':_ (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)).
 
 ## Update the OS
 * `sudo apt update`
