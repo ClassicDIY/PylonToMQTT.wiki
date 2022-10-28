@@ -192,22 +192,22 @@ Make sure that you have access to an MQTT broker; either install one on your ser
 
 Using the "Dockerfile" in the ~/PylonToMQTT-main/Code/Python directory will allow an image to be built that can run the program. The Dockerfile uses a base image that already includes python and instructions to install the 4 needed libraries.  
 
-1. Issue the following command to build the docker image in the docker virtual environment (only need to do this once):  
+* Issue the following command to build the docker image in the docker virtual environment (only need to do this once):  
     ```
     cd ~/PylonToMQTT-main/Code/Python
     docker build -t pylon_to_mqtt .
     ```
     note: the period at the end is required
     
-4. Run the docker image and pass the parameters (substituting the correct values for parameter values):  
-    ```
-    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --baud_rate 9600 --mqtt_host <127.0.0.1> --mqtt_port <1883> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password>
-    ```
-5. For example, if your Raspberry Pi is running the mosquitto MQTT broker (with no user/pw) and it's IP address is 192.168.86.23, the docker run command would look similar to this:  
+>  There are a number of parameters that may be set for the docker run command:  
+
+_    docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --baud_rate 9600 --mqtt_host <127.0.0.1> --mqtt_port <1883> --mqtt_root <PylonToMQTT> --mqtt_user <username> --mqtt_pass <password>_
+
+> 1. For example, if your Raspberry Pi is running the mosquitto MQTT broker (with no user/pw) and the broker's IP address is 192.168.86.23, the docker run command would look similar to this:  
     ```
     docker run -d --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host 192.168.86.23
     ``` 
-6.  If you setup mosquitto using IOTStack then you can specify the network and set the mqtt_host to the broker container name (mosquitto), the docker run command would look similar to this:  
+> 1.  If you setup mosquitto using IOTStack from _3.1 Preparing the Raspberry Pi_ then you can specify the network and set the mqtt_host to the broker container name (mosquitto), the docker run command would look similar to this:  
     ```
     docker run -d --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0 --network iotstack_default pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host mosquitto
     ``` 
