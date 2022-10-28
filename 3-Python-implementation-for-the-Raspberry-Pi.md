@@ -24,7 +24,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 1. Select the Raspberry Pi OS (32-bit) or the Raspberry Pi OS Lite (32-bit, no desktop).
 
-1. Press the gear icon and set the hostname to `battery`, enable SSH with password authentication, or public key, set the password for pi username.
+1. Press the gear icon and set the hostname to `battery`, enable SSH with password authentication, or public key, set the password for the `pi` username.
 
 1. Flash the image onto a A2 32g SD card. 
 
