@@ -6,7 +6,7 @@ An alternative to the ESP32, the python implementation of PylonToMQTT allows you
 * InfluxDB: Time series database used by Grafana
 * Grafana: Graphical interface.
 
-If you simply want to add PylonToMQTT to an existing setup that already has the above containers, skip to section 3.2. 
+If you simply want to add PylonToMQTT to an existing setup that already has the above containers, perform the steps in section 3.2. 
 
 # 3.1 Full installation on a Raspberry Pi using IOTStack.
 
@@ -279,7 +279,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 
 * Import sample dashboard from https://github.com/ClassicDIY/PylonToMQTT/blob/main/grafana_dashboard.json
 
-##  Troubleshooting: Connect to MQTT broker using MQTTfx to see the data PylonToMQTT is publishing.
+# 3.6 Troubleshooting: Connect to MQTT broker using MQTTfx to see the data PylonToMQTT is publishing.
 
 * Download and install _[MQTT.fx](https://mqttfx.jensd.de/)_
 
