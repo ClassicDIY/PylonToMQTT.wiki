@@ -46,7 +46,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 * `sudo reboot`
 
-* login again with **ssh pi@192.168.0.25**
+* login again with **ssh pi@battery.local**
 
 ## Setup IOTstack:
 
@@ -95,7 +95,7 @@ Before setting up IOTStack and docker, create a new group called docker and add 
    sudo reboot now
    ```
 
-* login again with **ssh pi@192.168.0.25**
+* login again with **ssh pi@battery.local**
 
    ```
    cd ~/IOTstack
@@ -231,7 +231,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
    docker container restart portainer-ce
    ```
 
-* Browse **192.168.0.25:9000**
+* Browse **battery.local:9000**
 
 * Create an **admin** User & Password
 * Select: **Docker (Manage the local Docker environment)**
@@ -244,7 +244,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_MQTTLogs.PNG)
 
 #### Setup grafana:
-* Browse **192.168.0.25:3000**
+* Browse **battery.local:3000**
 * Use admin/admin as the default username/password, set a new password
 * Create a new InfluxDB datasource ([Video tutorial](https://youtu.be/BaCugQvhQ00))
 * URL: **http://influxdb:8086**
