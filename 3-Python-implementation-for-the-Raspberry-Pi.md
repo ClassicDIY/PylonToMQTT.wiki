@@ -28,9 +28,9 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 1. Flash the image onto a A2 32g SD card. 
 
-1. install sd card into rpi and power it up.
+1. Install sd card into rpi and power it up.
 
-1. log in using **ssh pi@battery.local** (password from step 4)
+1. After a couple of minutes, log in using **ssh pi@battery.local** (password from step 4)
 
 1. run `sudo raspi-config`
 
