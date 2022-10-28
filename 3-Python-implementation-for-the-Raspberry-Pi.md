@@ -211,7 +211,7 @@ _docker run --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0  pylon_to_mq
     ``` 
 1.  If you setup mosquitto using IOTStack from _3.1 Preparing the Raspberry Pi_ then you can specify the network and set the mqtt_host to the broker container name (mosquitto), the docker run command would look similar to this:  
     ```
-    docker run -d --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0 --network iotstack_default pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host mosquitto
+    docker run -d --restart unless-stopped --name pylon_to_mqtt --device=/dev/ttyUSB0:/dev/ttyUSB0 --network iotstack_default pylon_to_mqtt --pylon_port /dev/ttyUSB0 --mqtt_host mosquitto
     ``` 
  
 If you get an error and need to re-run the docker run command, you may need to remove the old one. Use the following command.
