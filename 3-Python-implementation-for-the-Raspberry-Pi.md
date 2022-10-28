@@ -39,7 +39,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 * note 1: to use passwordless SSH access copy your public key to the _Set authorized_keys for 'pi':_ (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)).
 
-* note2: if you have previously connected to your pi using ssh with a different image, you may need to delete the entry in your %HOMEPATH%\.ssh\known_hosts file that refers to your pi's IP address. From the command prompt on windows, run: `notepad %HOMEPATH%\.ssh\known_hosts` delete the line with your pi's IP or hostname.
+* note2: if you have previously connected to your pi using ssh with a different image, you may need to delete the entry in your %HOMEPATH%\.ssh\known_hosts file that refers to your pi's IP address. From the command prompt on windows, run: `notepad %HOMEPATH%\.ssh\known_hosts` delete the line with your pi's IP or with the battery.local hostname.
 
 ## Update the OS
 * `sudo apt update`
