@@ -12,9 +12,10 @@ If you simply want to add PylonToMQTT to an existing setup that already has the 
 
 The following instructions describe how to setup a Raspberry Pi with the required components to make use of the PylonToMQTT app.  
 
-* Flash the Raspberry Pi OS onto SD card.
-* Install Docker and IOTstack.
+* Flash and update the Raspberry Pi.
+* Setup IOTstack.
 * Setup and configure the required container using IOTStack
+* Install pylon_to_mqtt either natively or in a container.
 
 ## Raspberry Pi setup
 
