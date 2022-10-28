@@ -237,7 +237,7 @@ If you get an error and need to re-run the docker run command, you may need to r
    docker container prune
    ```
 
-#### Setup telegraf:
+# 3.3 Setup telegraf:
 
    ```
    sudo cp ~/PylonToMQTT-main/Code/Python/telegraf.conf ~/IOTstack/volumes/telegraf/
@@ -247,7 +247,7 @@ If you get an error and need to re-run the docker run command, you may need to r
    docker container restart telegraf
    ```
 
-#### Setup Portainer-ce: 
+# 3.4 Access Portainer-ce: 
 _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)_
 
    ```
@@ -266,7 +266,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 * If everything works the PylonToMQTT logs should look like the following;
 ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_MQTTLogs.PNG)
 
-#### Setup grafana:
+# 3.5 Setup grafana:
 * Browse **battery.local:3000**
 * Use admin/admin as the default username/password, set a new password
 * Create a new InfluxDB datasource ([Video tutorial](https://youtu.be/BaCugQvhQ00))
