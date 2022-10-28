@@ -155,7 +155,7 @@ There are several ways to run this program:
 1. **Standalone** - must have an MQTT broker available and python 3 installed
 2. **docker** - must have an MQTT broker available and docker installed  
 
-* If you have done the steps from _3.1 Preparing the Raspberry Pi_ then you have the broker and docker installed, continue with 2. **docker**
+* If you have done the steps from _3.1 Preparing the Raspberry Pi_ then you have the broker and docker installed, continue with **2. Using docker**
 
 
 When it comes time to run the program, there are parameters that can be set or passed they are:  
