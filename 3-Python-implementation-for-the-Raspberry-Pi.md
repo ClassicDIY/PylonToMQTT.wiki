@@ -35,7 +35,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 1. run `sudo raspi-config`
 
-1. select **update** then **Finish **when done
+1. select **update** then **Finish **when done (might reboot depending on the update)
 
 * note 1: to use passwordless SSH access copy your public key to the _Set authorized_keys for 'pi':_ (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)).
 
