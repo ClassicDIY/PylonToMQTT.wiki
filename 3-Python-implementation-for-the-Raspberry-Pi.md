@@ -147,7 +147,9 @@ Before setting up IOTStack and docker, create a new group called docker and add 
 * You should see the following docker containers
  ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_docker_ps.PNG)
 
-# 3.2 Adding PylonToMQTT to an existing configuration.  
+# 3.2 Adding PylonToMQTT to an existing setup.  
+
+Skip this section if you have performed the full installation in section 3.1.
 
 ## **Get PylonToMQTT **
 
@@ -279,7 +281,9 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 
 * Import sample dashboard from https://github.com/ClassicDIY/PylonToMQTT/blob/main/grafana_dashboard.json
 
-# 3.6 Troubleshooting: Connect to MQTT broker using MQTTfx to see the data PylonToMQTT is publishing.
+# 3.6 Troubleshooting: 
+
+* Connect to MQTT broker using MQTTfx to see the data PylonToMQTT is publishing.
 
 * Download and install _[MQTT.fx](https://mqttfx.jensd.de/)_
 
