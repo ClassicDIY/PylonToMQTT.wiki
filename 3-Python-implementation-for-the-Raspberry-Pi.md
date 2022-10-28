@@ -8,7 +8,7 @@ An alternative to the ESP32, the python implementation of PylonToMQTT allows you
 
 If you simply want to add PylonToMQTT to an existing setup that already has the above containers, skip to section 3.2. 
 
-# 3.1 Preparing the Raspberry Pi  
+# 3.1 Full installation on a Raspberry Pi using IOTStack.
 
 The following instructions describe how to setup a Raspberry Pi with the required components to make use of the PylonToMQTT app.  
 
@@ -99,6 +99,23 @@ Before setting up IOTStack and docker, create a new group called docker and add 
 
 * login again with **ssh pi@battery.local**
 
+### Get PylonToMQTT:
+
+1. Download the code from github
+   ```
+   cd ~
+   wget https://github.com/ClassicDIY/PylonToMQTT/archive/refs/heads/main.zip
+   ```
+2. Extract the zip file: 
+   ``` 
+   unzip main.zip
+   ```
+3. Copy the compose-override.yml file to IOTStack
+   ```
+   cp ~/PylonToMQTT-main/Code/Python/compose-override.yml ~/IOTStack
+   ```
+### Run IOTStack to create the containers:
+
    ```
    cd ~/IOTstack
    ```
@@ -130,9 +147,9 @@ Before setting up IOTStack and docker, create a new group called docker and add 
 * You should see the following docker containers
  ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_docker_ps.PNG)
 
-# 3.2 Installing PylonToMQTT on a Raspberry Pi  
+# 3.2 Adding PylonToMQTT to an existing configuration.  
 
-## **Get It**
+## **Get PylonToMQTT **
 
 1. Copy this repository (if you understand git, you can get it that way too)  
    ```
