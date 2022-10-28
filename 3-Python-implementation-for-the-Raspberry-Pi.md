@@ -31,7 +31,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 1. Install sd card into rpi and power it up.
 
-1. After a couple of minutes, log in using **ssh pi@battery.local** (password from step 4)
+1. After a couple of minutes, log in using **ssh pi@battery.local** (password from step 4) (see note 2)
 
 1. run `sudo raspi-config`
 
@@ -46,7 +46,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 
 * `sudo apt upgrade -y` (available on new versions of Pi)
 
-* `sudo reboot`
+* `sudo reboot now`
 
 * login again with **ssh pi@battery.local**
 
@@ -152,8 +152,10 @@ Before setting up IOTStack and docker, create a new group called docker and add 
 
 There are several ways to run this program:
 
-1. **Standalone** - must have an MQTT server available and python 3 installed
-2. **docker** - must have an MQTT server available and docker installed  
+1. **Standalone** - must have an MQTT broker available and python 3 installed
+2. **docker** - must have an MQTT broker available and docker installed  
+
+* If you have done the steps from _3.1 Preparing the Raspberry Pi_ then you have the broker and docker installed, continue with 2. **docker**
 
 
 When it comes time to run the program, there are parameters that can be set or passed they are:  
