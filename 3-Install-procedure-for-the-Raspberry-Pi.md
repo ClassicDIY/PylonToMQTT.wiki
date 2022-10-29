@@ -6,7 +6,7 @@ The python implementation of PylonToMQTT allows you to run everything on a Raspb
 * InfluxDB: Time series database used by Grafana
 * Grafana: Graphical interface.
 
-If you simply want to add PylonToMQTT to an existing setup that already has the above containers, perform the steps in section 3.2. 
+If you simply want to add PylonToMQTT to an existing Raspberry Pi setup that already has the above containers, perform the steps in section 3.2. 
 
 # 3.1 Full installation on a Raspberry Pi using IOTStack.
 
