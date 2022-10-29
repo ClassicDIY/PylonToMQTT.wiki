@@ -2,7 +2,7 @@ Welcome to the PylonToMQTT wiki!
 
 ### PylonToMQTT is available for the Raspberry Pi and the ESP32.
 
-The Raspberry Pi implementation of PylonToMQTT allows you to run the required containers on a Raspberry Pi including mosquitto, telegraf, InfluxDB and Grafana.
+The Raspberry Pi implementation of PylonToMQTT allows you to run all the required containers on a Raspberry Pi including mosquitto, telegraf, InfluxDB and Grafana.
 > You use the console to USB cable to connect the Pi to the battery's console port.
 
 If you already have a Raspberry Pi running your HomeAssistant application that incorporates an MQTT broker and you want to include your battery's data to HomeAssistant, you can use the ESP32 implementation to publish your battery's data to your HOmeAssistant MQTT broker.
