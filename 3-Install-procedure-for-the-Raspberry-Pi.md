@@ -112,7 +112,7 @@ Before setting up IOTStack and docker, create a new group called docker and add 
    ```
 3. Copy the compose-override.yml file to IOTStack
    ```
-   cp ~/PylonToMQTT-main/Code/Python/compose-override.yml ~/IOTStack
+   cp ~/PylonToMQTT-main/Code/Python/compose-override.yml ~/IOTstack
    ```
 ### Run IOTStack to create the containers:
 
