@@ -5,6 +5,6 @@ Welcome to the PylonToMQTT wiki!
 ## [Install the pre configured Raspberry Pi image](https://github.com/ClassicDIY/PylonToMQTT/wiki/4.-Install-the-pre-configured-Raspberry-Pi-image)
 
 <p>
-<a href="url"><img src="https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/WIP.jpg" align="left" height="200" width="200" ></a>
+<a href="url"><img src="https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/grafana.PNG" align="left" height="600" width="1200" ></a>
 </p>
 
