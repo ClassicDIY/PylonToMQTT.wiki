@@ -256,7 +256,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
    docker container restart portainer-ce
    ```
 
-* Browse [battery.local:9000](http://battery.local:9000/#!/init/admin)
+* Browse [battery.local:9000](http://battery.local:9000/)
 
 * Create an **admin** User & Password
 * Select: **Docker (Manage the local Docker environment)**
@@ -269,7 +269,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
 ![Build Stack log](https://github.com/ClassicDIY/PylonToMQTT/blob/main/Pictures/IOTStack_MQTTLogs.PNG)
 
 # 3.5 Setup grafana:
-* Browse **battery.local:3000**
+* Browse [battery.local:3000](http://battery.local:3000)
 * Use admin/admin as the default username/password, set a new password
 * Create a new InfluxDB datasource ([Video tutorial](https://youtu.be/BaCugQvhQ00))
 * URL: **http://influxdb:8086**
