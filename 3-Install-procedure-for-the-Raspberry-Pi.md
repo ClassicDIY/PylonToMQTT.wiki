@@ -1,4 +1,4 @@
-An alternative to the ESP32, the python implementation of PylonToMQTT allows you to run everything on a Raspberry Pi including mosquitto, telegraf, InfluxDB and Grafana.
+The python implementation of PylonToMQTT allows you to run everything on a Raspberry Pi including mosquitto, telegraf, InfluxDB and Grafana.
 
 * PylonToMQTT: Reads serial data from the battery console port and publishes the results to an MQTT Broker.
 * Mosquitto: MQTT broker
