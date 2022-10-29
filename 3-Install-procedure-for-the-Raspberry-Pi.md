@@ -256,7 +256,7 @@ _(IOTStack documentation https://sensorsiot.github.io/IOTstack/Containers/Portai
    docker container restart portainer-ce
    ```
 
-* Browse **battery.local:9000**
+* Browse [battery.local:9000](battery.local:9000)
 
 * Create an **admin** User & Password
 * Select: **Docker (Manage the local Docker environment)**
