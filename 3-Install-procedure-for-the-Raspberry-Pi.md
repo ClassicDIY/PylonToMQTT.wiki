@@ -44,7 +44,7 @@ The following instructions describe how to setup a Raspberry Pi with the require
 ## Update the OS
 * `sudo apt update`
 
-* `sudo apt upgrade -y` (available on new versions of Pi)
+* `sudo apt upgrade -y`
 
 * `sudo reboot now`
 
