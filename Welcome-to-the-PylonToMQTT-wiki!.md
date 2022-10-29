@@ -1,4 +1,3 @@
-Welcome to the PylonToMQTT wiki!
 
 ### PylonToMQTT is available for the Raspberry Pi and the ESP32.
 
