@@ -2,7 +2,7 @@
 
 A homeassistant message will be sent for each reading, here is an example for the Voltage.Reading field.
  
-homeassistant/sensor/Rpi_Pack1_PackVoltage/config
+### homeassistant/sensor/Rpi_Pack1_PackVoltage/config
 `{`
   `"device_class": "voltage",`
   `"unit_of_measurement": "V",`
@@ -28,7 +28,7 @@ homeassistant/sensor/Rpi_Pack1_PackVoltage/config
 
 # Info:
 
-PylonToMQTT/Main/stat/info/Pack1
+### PylonToMQTT/Main/stat/info/Pack1
 `{`
   `"Version" : "P16S100A-1B470-1.04",`
   `"BarCode" : "1B470102010238D"`
@@ -37,12 +37,16 @@ PylonToMQTT/Main/stat/info/Pack1
 # Readings:
 
 State:
-   00: normal
-   01: below lower limit.
-   02: above higher limit.
-   >= 240: other error.
 
-PylonToMQTT/Main/stat/readings/Pack1
+>    00: normal.
+
+>    01: below lower limit.
+
+>    02: above higher limit.
+
+>    240: other error.
+
+### PylonToMQTT/Main/stat/readings/Pack1
 
 `{`
   `"Cells" : {`
